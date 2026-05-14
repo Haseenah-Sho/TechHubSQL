@@ -1,0 +1,1 @@
+insert into instructorLanguages(InstructorId, LanguageId) values(@instructorId, @languageId);

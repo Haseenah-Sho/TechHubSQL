@@ -1,0 +1,1 @@
+insert into batches(Name, ResumptionDate) values(@name, @resumptionDate);

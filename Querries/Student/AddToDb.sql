@@ -1,0 +1,1 @@
+insert into students(Name, Email, PhoneNo, Address, BatchId) values(@Name, @Email, @PhoneNo, @Address, @BatchId);

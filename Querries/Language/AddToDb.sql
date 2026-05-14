@@ -1,0 +1,1 @@
+insert into languages(Name) values(@name);

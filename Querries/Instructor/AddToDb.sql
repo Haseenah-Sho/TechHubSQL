@@ -1,0 +1,1 @@
+insert into instructors(Name, Email, PhoneNo) values(@name, @email, @phoneNo);

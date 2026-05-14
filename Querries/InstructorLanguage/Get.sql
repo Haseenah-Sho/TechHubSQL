@@ -1,0 +1,1 @@
+select * from instructorLanguages where LanguageId = @languageId;

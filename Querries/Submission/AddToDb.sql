@@ -1,0 +1,1 @@
+insert into submissions(StudentId, AssignmentId, SolutionStoragePath, Score, Feedback) values(@studentId, @assignmentId, @solutionStoragePath, @score, @feedback);

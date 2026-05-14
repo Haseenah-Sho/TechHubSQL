@@ -1,0 +1,1 @@
+insert into users(Email, Password, Role) values(@Email, @Password, @Role);

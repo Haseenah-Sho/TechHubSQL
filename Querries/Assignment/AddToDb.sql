@@ -1,0 +1,1 @@
+insert into assignments(InstructorId, BatchId, QuestionStoragePath, SubmissionDate) values (@instructorId, @batchId, @questionStoragePath, @submissionDate)

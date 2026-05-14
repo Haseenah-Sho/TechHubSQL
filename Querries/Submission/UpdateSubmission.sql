@@ -1,0 +1,1 @@
+update submissions set Score = @Score, Feedback = @Feedback where Id = @SubmissionId;

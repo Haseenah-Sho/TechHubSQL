@@ -1,0 +1,1 @@
+insert into guardians(Name, Email, PhoneNo) values (@name, @email, @phoneNo);
